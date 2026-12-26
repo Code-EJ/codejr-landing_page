@@ -16,7 +16,7 @@ const socialLinks = [
   },
   {
     label: "LinkedIn",
-    href: "https://www.linkedin.com/in/codeejr/",
+    href: "https://linkedin.com/company/codejunior",
   },
   {
     label: "GitHub",
@@ -52,16 +52,11 @@ export function Footer({ className }: { className?: string }) {
         <div className={styles.footerColumn}>
           <span className={styles.columnTitle}>Navegação</span>
 
-          <nav
-            className={styles.navigation}
-            aria-label="Navegação do rodapé"
-          >
+          <nav className={styles.navigation} aria-label="Navegação do rodapé">
             {navigationLinks.map((link) => (
               <a key={link.href} href={link.href}>
                 {link.label}
-                {link.href === "#contact" && (
-                  <span aria-hidden="true"> ↗</span>
-                )}
+                {link.href === "#contact" && <span aria-hidden="true"> ↗</span>}
               </a>
             ))}
           </nav>
@@ -90,11 +85,7 @@ export function Footer({ className }: { className?: string }) {
           <span className={styles.columnTitle}>Onde estamos</span>
 
           <address className={styles.address}>
-            <a
-              href={mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
+            <a href={mapsUrl} target="_blank" rel="noopener noreferrer">
               R. Álvares Maciel, 628
               <br />
               Santa Efigênia
@@ -110,9 +101,7 @@ export function Footer({ className }: { className?: string }) {
 
       <div className={styles.bottom}>
         <div className={styles.legal}>
-          <span>
-            © {currentYear} Code Soluções em Tecnologia Júnior.
-          </span>
+          <span>© {currentYear} Code Soluções em Tecnologia Júnior.</span>
 
           <span>CNPJ 53.244.903/0001-84</span>
 
