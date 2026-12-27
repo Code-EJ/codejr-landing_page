@@ -1,0 +1,80 @@
+name: Relatar um bug
+description: Informe um problema ou comportamento inesperado na landing page.
+title: "[BUG] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por ajudar a melhorar a landing page da CODE!
+        Antes de enviar, verifique se já existe uma issue sobre o mesmo problema.
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição do problema
+      description: Explique de forma clara o que está acontecendo.
+      placeholder: Ao clicar no botão..., a página...
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Passos para reproduzir
+      description: Liste as etapas necessárias para reproduzir o problema.
+      placeholder: |
+        1. Acesse...
+        2. Clique em...
+        3. Observe...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportamento esperado
+      description: O que deveria acontecer?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Comportamento observado
+      description: O que aconteceu no lugar?
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Navegador e versão
+      placeholder: Ex.: Chrome 131
+  - type: input
+    id: device
+    attributes:
+      label: Dispositivo ou sistema operacional
+      placeholder: Ex.: Windows 11, Android 15, iPhone
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Impacto
+      description: Qual é o impacto do problema?
+      options:
+        - Baixo — problema visual ou pouco frequente
+        - Médio — funcionalidade parcialmente prejudicada
+        - Alto — funcionalidade importante indisponível
+        - Crítico — aplicação inutilizável ou problema grave
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Evidências
+      description: Anexe capturas de tela, vídeos ou mensagens de erro, se possível.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmação
+      options:
+        - label: Verifiquei se já existe uma issue semelhante.
+          required: true
+        - label: Não incluí dados pessoais, credenciais ou informações sensíveis.
+          required: true

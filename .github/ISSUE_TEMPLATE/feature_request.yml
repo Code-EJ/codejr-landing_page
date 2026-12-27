@@ -1,0 +1,67 @@
+name: Sugerir uma melhoria
+description: Proponha uma funcionalidade ou melhoria para a landing page.
+title: "[FEATURE] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por contribuir com ideias para a landing page da CODE!
+        Explique a proposta e o benefício esperado para que ela possa ser avaliada.
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problema ou necessidade
+      description: Existe uma dificuldade ou oportunidade que motivou esta sugestão?
+      placeholder: Atualmente, visitantes...
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solução proposta
+      description: Descreva a melhoria ou funcionalidade que você gostaria de ver.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternativas consideradas
+      description: Existem outras formas de resolver o problema?
+  - type: textarea
+    id: impact
+    attributes:
+      label: Benefício esperado
+      description: Como a proposta pode melhorar a experiência, acessibilidade, performance ou conversão?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área relacionada
+      options:
+        - Interface e experiência do usuário
+        - Responsividade
+        - Acessibilidade
+        - Performance
+        - Conteúdo e comunicação
+        - Animações e interações
+        - SEO
+        - Outra
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Referências e evidências
+      description: Inclua links, imagens, exemplos ou inspirações, se houver.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmação
+      options:
+        - label: Verifiquei se já existe uma sugestão semelhante.
+          required: true
+        - label: Esta proposta está relacionada aos objetivos da landing page da CODE.
+          required: true
